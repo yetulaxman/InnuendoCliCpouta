@@ -521,3 +521,7 @@ Updating a new software means usually updating the container image of the softwa
  **Q6**: Innuendo indexing database is not getting updated despite transfering data to the desired species-specific input location (.../incoming/$spiecies) ?
  
  **A6** More likely, the indexing process is failed and there would be locking file (.lock file )that is not removed as indexing is not successful. Admins can remove the (.lock) file. The cron.log file at ../THL_RV/wgMLST_indexing/ can give detailed log on the indexing.
+
+ **Q7**: Trouble logging into innuendo machine (after issuing  ssh -i ~/.ssh/private_key   user@ip) due to the error: Received disconnect from 195.148.22.5 port 22:2: Too many authentication failures; Disconnected from 195.148.22.5 port 22
+  **A6**  Issue the command "ssh-add -D" and all identities will be removed.
+
