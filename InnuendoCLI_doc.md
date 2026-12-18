@@ -153,7 +153,7 @@ grapetree needs an input data with whole genome MLST alleilic profiles as numeri
  A search tool has been developed to find the nearest neighbors and retrieve their corresponding allelic profiles. To use this tool, you need to create a query file containing the allelic profile of a sample (see the example  file: indexquery in this GitHub repository), and then run the search for the sample’s nearest neighbors as shown below::
 
  ```bash
->index_profiles_species -f profile_inputdata_file -s species_name -q Q_errors_allowed_in_fastmlst_tool
+>index_profiles_species2 -f profile_inputdata_file -s species_name -q Q_errors_allowed_in_fastmlst_tool
 
 Options:
   -f FILE     Input file (required)
